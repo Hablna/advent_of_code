@@ -23,7 +23,7 @@ public class day1 {
         List<Integer> top3 = nombres.stream()
                 .collect(Collectors.groupingBy(Function.identity(), Collectors.counting()))
                 .entrySet().stream()
-                .sorted(Map.Entry.<Integer, Long>comparingByValue().reversed())
+                .sorted(Map.Entry.<Integer, Long>comparingByValue().reversed()) //DELETE .reversed for part 2
                 .limit(3)
                 .map(Map.Entry::getKey)
                 .toList();
