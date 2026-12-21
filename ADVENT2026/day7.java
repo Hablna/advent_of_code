@@ -14,7 +14,7 @@ public class day7 {
         Map<String, String> coordonneesTexte = new HashMap<>();
 
         for (String i : input){
-            String nom = i.split("is")[0].trim();
+            String nom = i.split(" is ")[0].trim();
             String coordoneeTexte = i.split("is")[1].trim();
             coordonneesTexte.put(nom, coordoneeTexte);
         }
